@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Tra cuu lich su don hang</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        table { border-collapse: collapse; width: 100%; margin-top: 16px; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th a { text-decoration: none; color: #000; }
+        .pagination a, .pagination span { margin: 0 4px; text-decoration: none; }
+        .active { font-weight: bold; }
+        .filter-form { display: flex; gap: 8px; align-items: center; }
+    </style>
+</head>
+<body>
+<h2>Lich su don hang</h2>
+
+<form class="filter-form" method="get" th:action="@{/orders}">
+    <input type="hidden" name="sortBy" th:value="${sortBy}">
+    <input type="hidden" name="direction" th:value="${direction}">
+    <input type="hidden" name="size" th:value="${orderPage.size}">
+    <input type="hidden" name="userId" th:value="${userId}">
+
+    <label for="status">Trang thai:</label>
+    <select id="status" name="status">
+        <option value="ALL" th:selected="${selectedStatus == 'ALL'}">Tat ca</option>
+        <option th:each="statusItem : ${statuses}"
+                th:value="${statusItem.name()}"
+                th:text="${statusItem.name()}"
+                th:selected="${selectedStatus == statusItem.name()}">
+        </option>
+    </select>
+
+    <button type="submit">Loc</button>
+</form>
+
+<table>
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Trang thai</th>
+        <th>
+            <a th:href="@{/orders(page=0,size=${orderPage.size},status=${selectedStatus},sortBy='createdAt',direction=${sortBy == 'createdAt' and direction == 'desc' ? 'asc' : 'desc'},userId=${userId})}">
+                Ngay tao
+            </a>
+        </th>
+        <th>
+            <a th:href="@{/orders(page=0,size=${orderPage.size},status=${selectedStatus},sortBy='totalAmount',direction=${sortBy == 'totalAmount' and direction == 'desc' ? 'asc' : 'desc'},userId=${userId})}">
+                Tong gia tri
+            </a>
+        </th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:if="${#lists.isEmpty(orders)}">
+        <td colspan="4">Khong co don hang nao</td>
+    </tr>
+    <tr th:each="order : ${orders}">
+        <td th:text="${order.id}"></td>
+        <td th:text="${order.status}"></td>
+        <td th:text="${#temporals.format(order.createdAt, 'yyyy-MM-dd HH:mm')}"></td>
+        <td th:text="${order.totalAmount}"></td>
+    </tr>
+    </tbody>
+</table>
+
+<div class="pagination" th:if="${orderPage.totalPages > 0}">
+    <a th:each="i : ${#numbers.sequence(0, orderPage.totalPages - 1)}"
+       th:href="@{/orders(page=${i},size=${orderPage.size},status=${selectedStatus},sortBy=${sortBy},direction=${direction},userId=${userId})}"
+       th:classappend="${i == currentPage} ? 'active' : ''"
+       th:text="${i + 1}">
+    </a>
+</div>
+</body>
+</html>
+

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.bai03_ss15.service.OrderServiceImplTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-04-27T14:59:20.970Z" hostname="MSI" time="2.289">
+  <properties/>
+  <testcase name="shouldFallbackToLastPageWhenPageExceedsRange()" classname="com.example.bai03_ss15.service.OrderServiceImplTest" time="2.228"/>
+  <testcase name="shouldUseDefaultSortWhenSortByIsInvalid()" classname="com.example.bai03_ss15.service.OrderServiceImplTest" time="0.013"/>
+  <testcase name="shouldFilterByStatusWhenStatusIsValid()" classname="com.example.bai03_ss15.service.OrderServiceImplTest" time="0.016"/>
+  <testcase name="shouldFallbackToFirstPageWhenNegativePage()" classname="com.example.bai03_ss15.service.OrderServiceImplTest" time="0.02"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

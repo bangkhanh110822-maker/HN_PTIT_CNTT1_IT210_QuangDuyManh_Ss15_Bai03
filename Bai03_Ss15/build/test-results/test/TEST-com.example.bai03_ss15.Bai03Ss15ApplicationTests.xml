@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.bai03_ss15.Bai03Ss15ApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-04-27T14:59:15.203Z" hostname="MSI" time="5.762">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.example.bai03_ss15.Bai03Ss15ApplicationTests" time="0.377"/>
+  <system-out><![CDATA[21:59:15.337 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.bai03_ss15.Bai03Ss15ApplicationTests]: Bai03Ss15ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:59:15.399 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.bai03_ss15.Bai03Ss15Application for test class com.example.bai03_ss15.Bai03Ss15ApplicationTests
+21:59:15.457 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.bai03_ss15.Bai03Ss15ApplicationTests]: Bai03Ss15ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:59:15.458 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.bai03_ss15.Bai03Ss15Application for test class com.example.bai03_ss15.Bai03Ss15ApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-04-27T21:59:15.695+07:00  INFO 20268 --- [    Test worker] c.e.b.Bai03Ss15ApplicationTests          : Starting Bai03Ss15ApplicationTests using Java 17.0.18 with PID 20268 (started by ADMIN in D:\Java_IT210_\Ss15\Bai03_Ss15)
+2026-04-27T21:59:15.695+07:00  INFO 20268 --- [    Test worker] c.e.b.Bai03Ss15ApplicationTests          : No active profile set, falling back to 1 default profile: "default"
+2026-04-27T21:59:16.157+07:00  INFO 20268 --- [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-27T21:59:16.213+07:00  INFO 20268 --- [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 47 ms. Found 1 JPA repository interface.
+2026-04-27T21:59:16.523+07:00  INFO 20268 --- [    Test worker] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-04-27T21:59:16.617+07:00  INFO 20268 --- [    Test worker] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-04-27T21:59:17.000+07:00  INFO 20268 --- [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-27T21:59:17.021+07:00  INFO 20268 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-27T21:59:17.160+07:00  INFO 20268 --- [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-04-27T21:59:17.161+07:00  INFO 20268 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-27T21:59:17.199+07:00  INFO 20268 --- [    Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:testdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: TESTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-27T21:59:17.862+07:00  INFO 20268 --- [    Test worker] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-27T21:59:17.908+07:00  INFO 20268 --- [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-27T21:59:18.759+07:00  INFO 20268 --- [    Test worker] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-27T21:59:19.152+07:00  WARN 20268 --- [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-27T21:59:20.537+07:00  INFO 20268 --- [    Test worker] c.e.b.Bai03Ss15ApplicationTests          : Started Bai03Ss15ApplicationTests in 5.019 seconds (process running for 6.009)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
